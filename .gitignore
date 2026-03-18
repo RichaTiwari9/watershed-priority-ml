@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Large data files
+data/raw/
+data/external/
+data/processed/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model binaries
+models/
+
+# OS noise
+.DS_Store
+__pycache__/
+*.pyc
